@@ -35,7 +35,7 @@
     "url": "https://github.com/styfle/copee/issues"
   },
   "devDependencies": {
-    "rollup": "^4.2.0",
+    "rollup": "^5.2.1",
     "typescript": "^7.0.2"
   }
 }
